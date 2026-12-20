@@ -1,25 +1,27 @@
 import React from "react";
 
-import { BallCanvas } from "./canvas";
 import { SectionWrapper } from "../hoc";
 import { technologies } from "../constants";
 
 const Tech = () => {
   return (
-    <div className='flex flex-row flex-wrap justify-center gap-10'>
+    <ul className='flex flex-row flex-wrap justify-center gap-10'>
       {technologies.map((technology) => (
-        <div className='w-28 h-28' key={technology.name}>
-          <div className="hidden md:block">
-          <BallCanvas  icon={technology.icon} />
-          </div>
-          <div className="md:hidden block">
-             <img src={technology.icon} alt="" />
-          </div>
-        </div>
+        <li
+          className='w-28 h-28 flex items-center justify-center rounded-full bg-tertiary p-5 transition-transform duration-300 hover:-translate-y-1'
+          key={technology.name}
+        >
+          <img
+            src={technology.icon}
+            alt={technology.name}
+            title={technology.name}
+            loading='lazy'
+            className='w-full h-full object-contain'
+          />
+        </li>
       ))}
-    </div>
+    </ul>
   );
-
 };
 
 export default SectionWrapper(Tech, "");
