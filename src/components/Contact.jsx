@@ -151,9 +151,31 @@ const Contact = () => {
 
       <motion.div
         variants={slideIn("right", "tween", 0.2, 1)}
-        className='xl:flex-1 xl:h-auto md:h-[550px] h-[350px]'
+        className='xl:flex-1 xl:h-auto md:h-[550px] h-[350px] flex flex-col'
       >
-        <EarthCanvas />
+        <div className='flex-1 min-h-0'>
+          <EarthCanvas />
+        </div>
+        <p className='text-secondary text-[12px] text-center pt-2'>
+          {"\"Stylized planet\" by "}
+          <a
+            href='https://sketchfab.com/cmzw'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='underline hover:text-white'
+          >
+            cmzw
+          </a>
+          {", "}
+          <a
+            href='http://creativecommons.org/licenses/by/4.0/'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='underline hover:text-white'
+          >
+            CC BY 4.0
+          </a>
+        </p>
       </motion.div>
     </div>
   );
