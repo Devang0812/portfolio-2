@@ -1,5 +1,4 @@
 import Earth from "./Earth";
-import Ball from "./Ball";
 import Computers from "./Computers";
 import Stars from "./Stars";
 import { withCanvasErrorBoundary } from "./CanvasErrorBoundary";
@@ -12,7 +11,6 @@ const EarthCanvas = withCanvasErrorBoundary(
   "Earth",
   <CanvasFallbackImage src={earthFallback} alt="Illustration of planet Earth" />
 );
-const BallCanvas = withCanvasErrorBoundary(Ball, "Ball");
 const ComputersCanvas = withCanvasErrorBoundary(
   Computers,
   "Computers",
@@ -23,4 +21,4 @@ const ComputersCanvas = withCanvasErrorBoundary(
 );
 const StarsCanvas = withCanvasErrorBoundary(Stars, "Stars");
 
-export { EarthCanvas, BallCanvas, ComputersCanvas, StarsCanvas };
+export { EarthCanvas, ComputersCanvas, StarsCanvas };
